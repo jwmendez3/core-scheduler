@@ -1,0 +1,9 @@
+# core-scheduler (jwmendez3) local ignores
+*.tar.gz
+.env
+build/
+*.swo
+tmp/
+.pytest_cache/
+.vscode/
+coverage/
